@@ -109,7 +109,7 @@ function App() {
             <Grid container spacing={2} justifyContent="center" alignItems="center">
               <Grid item xs={8}>
                 <TextField
-                  label="Enter postcode (e.g. ML1)"
+                  label="Enter area code (e.g. TW6)"
                   fullWidth
                   variant="outlined"
                   value={postcode}
